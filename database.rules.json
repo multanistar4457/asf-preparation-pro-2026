@@ -17,6 +17,12 @@
         ".read": "auth != null && (auth.uid == $uid || auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2')",
         ".write": "auth != null && auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2'"
       }
+    },
+    "testResults": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid == $uid || auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2')",
+        ".write": "auth != null && auth.uid == $uid"
+      }
     }
   }
 }
