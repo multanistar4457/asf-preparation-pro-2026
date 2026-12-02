@@ -1,0 +1,22 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "questions": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2'"
+    },
+    "signupRequests": {
+      ".read": "auth != null && auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2'",
+      "$uid": {
+        ".write": "auth != null && (auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2' || (auth.uid == $uid && !data.exists()))"
+      }
+    },
+    "approvedUsers": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid == $uid || auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2')",
+        ".write": "auth != null && auth.uid == '88lIbKFu7UcoIdWyXeB30lV5hPc2'"
+      }
+    }
+  }
+}
